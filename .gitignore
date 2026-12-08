@@ -29,3 +29,7 @@ industrial-data-pipeline-218acf82af89.json
 # 6. Cache pytest
 
 .pytest_cache
+
+# 7. SFTP host verification
+
+known_hosts
